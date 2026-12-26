@@ -11,5 +11,5 @@ Dec 2024 - Aug 2025 · 9 mos
 
 - Present with relevant topics and facts regarding astronomy, space science, and planetarium during before the dome session classes.
 
-- jkbsja
+
 
